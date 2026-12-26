@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AutoWizard — автосервіс у Дніпрі</title>
+<meta name="claude:search" content="Сайт автосервісу AutoWizard у Дніпрі: послуги, переваги, відгуки, контакти та форма заявки. Темний преміальний дизайн із неоновими акцентами й анімованим контуром авто.">
+<meta name="description" content="AutoWizard у Дніпрі: діагностика, обслуговування та ремонт автомобілів. Запис за телефоном +380 97 058 29 18.">
+<meta property="og:title" content="AutoWizard — автосервіс у Дніпрі">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2307090C'/><path d='M5 21v-4l4-1 4-6h8l6 7v4' fill='none' stroke='%2327E0E8' stroke-width='2.5'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"AutoWizard","telephone":"+380970582918","address":{"@type":"PostalAddress","addressLocality":"Дніпро","addressCountry":"UA"},"sameAs":["https://instagram.com/autowizard_in_ua"]}</script>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#07090C;--bg2:#10151D;--bg3:#0B1118;
+  --c:#20DCE8;--c2:#27E0E8;--b:#328CFF;
+  --t:#EEF4F8;--m:#93A4B5;--m2:#6F8296;
+  --l:rgba(140,200,255,.14);--l2:rgba(140,200,255,.08);
+  --glow:rgba(32,220,232,.35);--glow-b:rgba(50,140,255,.28);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  background:var(--bg);color:var(--t);
+  font:400 16px/1.65 Manrope,system-ui,sans-serif;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.logo{font-family:Unbounded,Manrope,sans-serif;font-weight:600;line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,5vw,4.1rem)}
+h2{font-size:clamp(1.6rem,3.6vw,2.8rem);max-width:19ch;margin-bottom:40px}
+h3{font-size:1.05rem;margin-bottom:8px}
+p{color:var(--m)}
+a{color:inherit;text-decoration:none}
+section{padding:110px max(20px,calc((100% - 1180px)/2));position:relative}
+
+/* ---------- Декоративные элементы ---------- */
+.sec-label{
+  display:inline-flex;align-items:center;gap:10px;
+  font:600 .72rem/1 Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--c);margin-bottom:18px;
+}
+.sec-label:before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--c))}
+.sec-num{
+  position:absolute;top:80px;right:max(20px,calc((100% - 1180px)/2));
+  font:600 clamp(3rem,8vw,7rem)/1 Unbounded,sans-serif;
+  color:transparent;-webkit-text-stroke:1px rgba(140,200,255,.14);
+  pointer-events:none;user-select:none;
+}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--l),transparent);max-width:1180px;margin:0 auto}
+
+/* ---------- Glass ---------- */
+.glass{
+  background:linear-gradient(160deg,rgba(16,26,38,.66),rgba(11,17,24,.55));
+  border:1px solid var(--l);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-radius:18px;
+}
+
+/* ---------- Header ---------- */
+header{
+  position:fixed;z-index:20;
+  top:calc(12px + env(safe-area-inset-top,0px));left:12px;right:12px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;
+  transition:background .4s,border-color .4s,box-shadow .4s,transform .4s;
+}
+header.scrolled{
+  background:linear-gradient(160deg,rgba(7,9,12,.86),rgba(16,21,29,.78));
+  border-color:rgba(140,200,255,.22);
+  box-shadow:0 18px 60px rgba(0,0,0,.55),0 0 0 1px rgba(32,220,232,.05) inset;
+}
+.logo{display:flex;gap:9px;align-items:center;font-size:1rem}
+.logo svg{width:34px;filter:drop-shadow(0 0 8px var(--glow))}
+nav{display:flex;gap:26px;font-size:.9rem}
+nav a{position:relative;padding:4px 0;color:var(--m);transition:color .3s}
+nav a:after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;
+  background:linear-gradient(90deg,var(--c),var(--b));
+  transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1);
+}
+nav a:hover,nav a.active{color:var(--t)}
+nav a:hover:after,nav a.active:after{transform:scaleX(1)}
+.acts{display:flex;gap:8px}
+
+/* ---------- Buttons ---------- */
+.btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1px solid var(--l);border-radius:40px;
+  padding:12px 24px;font:600 .9rem Manrope,sans-serif;color:var(--t);
+  background:rgba(16,26,38,.4);cursor:pointer;overflow:hidden;
+  transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s,color .3s;
+}
+.btn:before{
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  background:linear-gradient(100deg,var(--c),var(--b));
+  opacity:0;transition:opacity .35s;z-index:-1;
+}
+.btn:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 0 34px var(--glow),0 10px 30px rgba(0,0,0,.4)}
+.btn:active{transform:translateY(0)}
+.fill{
+  background:linear-gradient(100deg,var(--c),var(--b));
+  color:#031018;border-color:transparent;
+  box-shadow:0 0 0 1px rgba(255,255,255,.06) inset,0 10px 30px rgba(32,220,232,.18);
+  animation:glowPulse 4.5s ease-in-out infinite;
+}
+.fill:hover{color:#031018;box-shadow:0 0 44px var(--glow),0 14px 38px rgba(50,140,255,.28)}
+.fill:before{display:none}
+@keyframes glowPulse{50%{box-shadow:0 0 30px rgba(32,220,232,.45),0 10px 30px rgba(50,140,255,.22)}}
+header .btn{padding:7px 15px;font-size:.82rem}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px;border-radius:6px}
+#burger{display:none;background:none;border:0;color:var(--t);font-size:1.6rem;cursor:pointer;line-height:1}
+
+/* ---------- Hero ---------- */
+.hero{
+  min-height:100vh;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:30px;
+  position:relative;isolation:isolate;overflow:hidden;
+  padding-top:120px;
+}
+.hero:before{
+  content:"";position:absolute;inset:-20%;z-index:-2;
+  background:
+    radial-gradient(38% 42% at 74% 44%,rgba(50,140,255,.28),transparent 70%),
+    radial-gradient(30% 34% at 18% 82%,rgba(32,220,232,.14),transparent 70%),
+    radial-gradient(24% 28% at 55% 12%,rgba(50,140,255,.12),transparent 70%);
+  animation:drift 16s ease-in-out infinite alternate;
+  filter:blur(10px);
+}
+.hero:after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 119px,rgba(140,200,255,.045) 119px 120px),
+    linear-gradient(180deg,transparent 60%,rgba(7,9,12,.9));
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.9));
+}
+@keyframes drift{to{transform:translate(4%,-3%) scale(1.05)}}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 15px;font-size:.8rem;margin-bottom:24px;border-radius:30px;
+  color:var(--t);letter-spacing:.02em;
+}
+.badge i{
+  width:7px;height:7px;border-radius:50%;background:var(--c);
+  box-shadow:0 0 10px var(--c);animation:pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse{50%{opacity:.35;transform:scale(.85)}}
+.hero h1{position:relative}
+.hero h1 span{color:var(--c);text-shadow:0 0 28px rgba(32,220,232,.35)}
+.hero p{margin:24px 0 32px;max-width:46ch;font-size:1.08rem;color:var(--m)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-stats{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.hero-stats div{font:600 1.05rem Unbounded,sans-serif;color:var(--t)}
+.hero-stats span{display:block;font:500 .72rem Manrope,sans-serif;color:var(--m2);letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+
+/* Stage / автомобиль */
+.stage{
+  position:relative;aspect-ratio:4/3;border-radius:28px;overflow:hidden;
+  background:
+    linear-gradient(transparent 62%,rgba(32,220,232,.10)),
+    repeating-linear-gradient(90deg,transparent 0 78px,rgba(140,200,255,.07) 78px 80px),
+    var(--bg2);
+  border:1px solid var(--l);
+  display:grid;place-items:center;
+  will-change:transform;
+  box-shadow:0 40px 100px rgba(0,0,0,.55),0 0 0 1px rgba(32,220,232,.06) inset;
+}
+.stage:before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 60% at 50% 55%,rgba(50,140,255,.20),transparent 70%);
+  pointer-events:none;
+}
+.ph{position:absolute;inset:0;background:center/cover;opacity:.7;filter:saturate(.9) contrast(1.05)}
+.stage svg{position:relative;width:94%;filter:drop-shadow(0 0 9px var(--c)) drop-shadow(0 0 26px rgba(32,220,232,.35))}
+.draw *{
+  fill:none;stroke:var(--c);stroke-width:2;stroke-linecap:round;
+  stroke-dasharray:1;stroke-dashoffset:1;
+  animation:draw 3.5s .3s ease forwards;
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+.stage .corner{position:absolute;width:26px;height:26px;border:1px solid var(--c);opacity:.5}
+.stage .c1{top:18px;left:18px;border-right:0;border-bottom:0}
+.stage .c2{top:18px;right:18px;border-left:0;border-bottom:0}
+.stage .c3{bottom:18px;left:18px;border-right:0;border-top:0}
+.stage .c4{bottom:18px;right:18px;border-left:0;border-top:0}
+
+/* ---------- Cards / Services ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.card{
+  position:relative;overflow:hidden;
+  transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s,box-shadow .5s;
+}
+.card:hover{
+  transform:translateY(-6px) scale(1.012);
+  border-color:rgba(32,220,232,.55);
+  box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 40px rgba(32,220,232,.22);
+}
+.card:before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(50% 40% at 50% 0%,rgba(32,220,232,.16),transparent 70%);
+  opacity:0;transition:opacity .5s;
+}
+.card:hover:before{opacity:1}
+.pic{height:170px;overflow:hidden;position:relative}
+.pic div{
+  height:100%;display:grid;place-items:center;font-size:3.4rem;
+  background:radial-gradient(circle at 50% 40%,#16405a,#0b1118 72%) center/cover;
+  transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s;
+}
+.card:hover .pic div{transform:scale(1.12);filter:saturate(1.15) brightness(1.08)}
+.pic:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 55%,rgba(7,9,12,.85));
+}
+.body{padding:22px;position:relative}
+.body h3{display:flex;align-items:center;gap:10px}
+.ico{
+  width:34px;height:34px;display:grid;place-items:center;border-radius:10px;
+  background:rgba(32,220,232,.1);border:1px solid rgba(32,220,232,.25);
+  font-size:1.05rem;transition:transform .4s,box-shadow .4s;
+}
+.card:hover .ico{transform:translateY(-2px) rotate(-4deg);box-shadow:0 0 18px var(--glow)}
+.arrow{
+  position:absolute;right:22px;bottom:22px;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;border:1px solid var(--l);color:var(--c);
+  transition:transform .4s,background .4s,color .4s,border-color .4s;
+}
+.card:hover .arrow{background:linear-gradient(100deg,var(--c),var(--b));color:#031018;border-color:transparent;transform:translateX(3px)}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--c);font-weight:600;list-style:none;display:inline-flex;align-items:center;gap:6px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.05rem;transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin-top:10px;font-size:.92rem}
+
+/* ---------- Why ---------- */
+.why{background:linear-gradient(180deg,transparent,var(--bg2) 18%,var(--bg2) 82%,transparent)}
+.why .grid{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+.why .box{position:relative;padding:28px 24px;overflow:hidden;transition:transform .45s,border-color .4s,box-shadow .45s}
+.why .box:hover{transform:translateY(-5px);border-color:rgba(32,220,232,.45);box-shadow:0 20px 50px rgba(0,0,0,.45),0 0 34px rgba(32,220,232,.16)}
+.why svg{width:44px;fill:none;stroke:var(--c);stroke-width:1.6;filter:drop-shadow(0 0 7px var(--c));margin-bottom:18px;transition:transform .45s}
+.why .box:hover svg{transform:translateY(-3px) scale(1.06)}
+.why h3{font-size:1rem;line-height:1.35}
+.why .box:after{
+  content:"";position:absolute;right:-30px;bottom:-30px;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(32,220,232,.14),transparent 70%);opacity:0;transition:opacity .45s;
+}
+.why .box:hover:after{opacity:1}
+
+/* ---------- About ---------- */
+.about{
+  position:relative;min-height:70vh;display:flex;align-items:center;
+  background:
+    linear-gradient(90deg,var(--bg) 30%,rgba(7,9,12,.55) 60%,transparent),
+    var(--shop,radial-gradient(50% 70% at 80% 40%,#123a55,#07090C)) center/cover;
+  border-top:1px solid var(--l2);border-bottom:1px solid var(--l2);
+}
+.about p{max-width:52ch;font-size:1.05rem}
+.about .rv{max-width:560px}
+.about-stats{display:flex;gap:22px;margin-top:34px;flex-wrap:wrap}
+.about-stats div{padding:14px 18px;border-left:2px solid var(--c);background:rgba(16,26,38,.4);border-radius:0 12px 12px 0}
+.about-stats b{display:block;font:600 1.1rem Unbounded,sans-serif;color:var(--t)}
+.about-stats span{font-size:.78rem;color:var(--m2);letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- Process ---------- */
+.process{position:relative}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+.steps:before{
+  content:"";position:absolute;top:26px;left:8%;right:8%;height:1px;
+  background:linear-gradient(90deg,transparent,var(--l),var(--c),var(--l),transparent);opacity:.6;
+}
+.step{position:relative;padding-top:14px;text-align:left}
+.step .num{
+  width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
+  font:600 1rem Unbounded,sans-serif;color:var(--c);
+  background:radial-gradient(circle,#10202c,#0b1118);
+  border:1px solid rgba(32,220,232,.35);
+  box-shadow:0 0 22px rgba(32,220,232,.18);
+  margin-bottom:18px;position:relative;z-index:1;
+  transition:transform .4s,box-shadow .4s;
+}
+.step:hover .num{transform:translateY(-4px);box-shadow:0 0 32px var(--glow)}
+.step h3{font-size:.98rem}
+.step p{font-size:.9rem;margin-top:6px}
+
+/* ---------- Gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}
+.shot{
+  position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;
+  border:1px solid var(--l);background:var(--bg2);
+  display:grid;place-items:center;
+  transition:transform .5s,border-color .4s,box-shadow .5s;
+}
+.shot div{
+  position:absolute;inset:0;display:grid;place-items:center;font-size:2.6rem;
+  background:radial-gradient(circle at 50% 45%,#16405a,#0b1118 72%);
+  transition:transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.shot:hover{transform:translateY(-4px);border-color:rgba(32,220,232,.5);box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 30px rgba(32,220,232,.16)}
+.shot:hover div{transform:scale(1.1)}
+.shot span{
+  position:relative;z-index:1;padding:6px 12px;border-radius:30px;
+  font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;
+  background:rgba(7,9,12,.65);border:1px solid var(--l);color:var(--m);
+}
+
+/* ---------- Reviews ---------- */
+#revs .box{padding:24px;position:relative;transition:transform .45s,border-color .4s,box-shadow .45s}
+#revs .box:hover{transform:translateY(-4px);border-color:rgba(32,220,232,.4);box-shadow:0 18px 46px rgba(0,0,0,.45)}
+#revs blockquote:before{content:"“";font:700 3rem Unbounded,sans-serif;color:var(--c);opacity:.35;line-height:.6;display:block;margin-bottom:8px}
+#revs h3{margin-top:14px;font-size:.95rem;color:var(--t)}
+
+/* ---------- Contacts ---------- */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.box{padding:26px}
+.tel{
+  display:block;font:600 clamp(1.3rem,3vw,2rem) Unbounded,sans-serif;
+  margin:8px 0;color:var(--t);transition:color .3s,text-shadow .3s;
+}
+.tel:hover{color:var(--c);text-shadow:0 0 24px rgba(32,220,232,.35)}
+form{display:grid;gap:14px}
+label{font-size:.85rem;display:grid;gap:6px;color:var(--m)}
+input,textarea{
+  width:100%;padding:13px;border-radius:12px;border:1px solid var(--l);
+  background:rgba(7,9,12,.7);color:var(--t);font:inherit;
+  transition:border-color .3s,box-shadow .3s,background .3s;
+}
+input:focus,textarea:focus{outline:none;border-color:var(--c);box-shadow:0 0 0 3px rgba(32,220,232,.12);background:rgba(7,9,12,.9)}
+#out{white-space:pre-wrap;margin:14px 0;font-size:.9rem;color:var(--t)}
+#done{padding-top:6px}
+
+/* ---------- Footer ---------- */
+footer{
+  padding:60px max(20px,calc((100% - 1180px)/2)) calc(36px + env(safe-area-inset-bottom,0px));
+  border-top:1px solid var(--l);
+  background:linear-gradient(180deg,transparent,rgba(16,21,29,.6));
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:34px;margin-bottom:40px}
+.foot-grid h4{font:600 .8rem Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--m2);margin-bottom:16px}
+.foot-grid a{display:block;color:var(--m);font-size:.92rem;padding:4px 0;transition:color .3s,transform .3s}
+.foot-grid a:hover{color:var(--c);transform:translateX(3px)}
+.foot-grid p{font-size:.92rem}
+.foot-brand .logo{margin-bottom:14px}
+.foot-bottom{
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-top:24px;border-top:1px solid var(--l2);font-size:.84rem;color:var(--m2);
+}
+.foot-bottom a{color:var(--m2);transition:color .3s}
+.foot-bottom a:hover{color:var(--c)}
+
+/* ---------- Reveal / stagger ---------- */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+.js .stagger>*{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .stagger.on>*{opacity:1;transform:none}
+.stagger.on>*:nth-child(1){transition-delay:.05s}
+.stagger.on>*:nth-child(2){transition-delay:.12s}
+.stagger.on>*:nth-child(3){transition-delay:.19s}
+.stagger.on>*:nth-child(4){transition-delay:.26s}
+.stagger.on>*:nth-child(5){transition-delay:.33s}
+.stagger.on>*:nth-child(6){transition-delay:.40s}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1000px){
+  #burger{display:block}
+  nav{
+    display:none;position:absolute;top:110%;left:0;right:0;flex-direction:column;
+    padding:22px;background:linear-gradient(160deg,rgba(16,26,38,.96),rgba(11,17,24,.96));
+    border:1px solid var(--l);border-radius:18px;font-size:1.15rem;
+    backdrop-filter:blur(16px);box-shadow:0 24px 60px rgba(0,0,0,.6);
+  }
+  nav.open{display:flex}
+  .hero,.two{grid-template-columns:1fr}
+  .hero{padding-top:130px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .steps:before{display:none}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .sec-num{display:none}
+}
+@media(max-width:600px){
+  header .acts{display:none}
+  section{padding-top:80px;padding-bottom:80px}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .draw *{stroke-dashoffset:0}
+  .js .rv,.js .stagger>*{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<header class="glass" id="hdr">
+  <a class="logo" href="#top">
+    <svg viewBox="0 0 32 20" fill="none" stroke="#20DCE8" stroke-width="2"><path d="M2 15v-4l4-1 5-7h9l8 8 2 1v3M2 15h28"/></svg>
+    AutoWizard
+  </a>
+  <nav id="nav" aria-label="Головне меню">
+    <a href="#services">Послуги</a>
+    <a href="#why">Переваги</a>
+    <a href="#process">Етапи</a>
+    <a href="#about">Про нас</a>
+    <a href="#gallery">Роботи</a>
+    <a href="#reviews">Відгуки</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+  <div class="acts">
+    <a class="btn fill" href="#contacts">Записатися</a>
+    <a class="btn" href="tel:+380970582918">Зателефонувати</a>
+  </div>
+  <button id="burger" aria-label="Меню" aria-expanded="false">☰</button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <span class="badge glass"><i></i> Автосервіс у Дніпрі · Професійний підхід</span>
+      <h1>Твій автомобіль<br>заслуговує на <span>ідеальний сервіс.</span></h1>
+      <p>Діагностика, обслуговування та ремонт автомобілів. Дбаємо про кожну деталь, щоб ти почувався впевнено за кермом.</p>
+      <div class="row">
+        <a class="btn fill" href="#contacts">Записатися на сервіс</a>
+        <a class="btn" href="#services">Наші послуги</a>
+      </div>
+      <div class="hero-stats">
+        <div>Дніпро<span>Локація</span></div>
+        <div>+380 97 058 29 18<span>Телефон</span></div>
+        <div>@autowizard_in_ua<span>Instagram</span></div>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="ph" id="heroPh"></div>
+      <span class="corner c1"></span><span class="corner c2"></span>
+      <span class="corner c3"></span><span class="corner c4"></span>
+      <svg class="draw" viewBox="0 0 600 220" role="img" aria-label="Контур спортивного автомобіля">
+        <path pathLength="1" d="M42 165C30 160 28 135 42 122C70 108 120 100 175 96C220 62 260 45 325 45C390 46 435 68 480 98C530 103 565 112 572 130L570 162L520 168M420 170H190M90 168L42 165"/>
+        <path pathLength="1" d="M198 96C235 68 265 58 318 58L325 98ZM340 58C385 61 415 76 450 100L345 99Z"/>
+        <path pathLength="1" d="M50 132L100 128M530 122L570 132M180 110C280 118 400 112 510 118"/>
+        <circle pathLength="1" cx="140" cy="168" r="39"/>
+        <circle pathLength="1" cx="140" cy="168" r="18"/>
+        <circle pathLength="1" cx="470" cy="168" r="39"/>
+        <circle pathLength="1" cx="470" cy="168" r="18"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <span class="sec-num">01</span>
+    <span class="sec-label">Послуги</span>
+    <h2>Комплексний догляд за твоїм авто</h2>
+    <div class="grid stagger" id="cards"></div>
+    <p style="margin-top:24px">Наявність конкретної послуги для твого авто уточнюй під час запису.</p>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" class="why">
+    <span class="sec-num">02</span>
+    <span class="sec-label">Переваги</span>
+    <h2>Чому обирають AutoWizard?</h2>
+    <div class="grid stagger">
+      <div
